@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-30T15:07:59 IST" name="Default suite" finished-at="2025-11-30T15:08:16 IST" duration-ms="16848">
+    <groups>
+    </groups>
+    <test started-at="2025-11-30T15:07:59 IST" name="Default test" finished-at="2025-11-30T15:08:16 IST" duration-ms="16848">
+      <class name="testscripts.regression.ValidateLogin">
+        <test-method is-config="true" signature="fileSetUp()[pri:0, instance:testscripts.regression.ValidateLogin@7dcf94f8]" started-at="2025-11-30T15:07:59 IST" name="fileSetUp" finished-at="2025-11-30T15:07:59 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fileSetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testscripts.regression.ValidateLogin@7dcf94f8]" started-at="2025-11-30T15:08:00 IST" name="setUp" finished-at="2025-11-30T15:08:10 IST" duration-ms="9913" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validateLoginTest(java.util.HashMap)[pri:0, instance:testscripts.regression.ValidateLogin@7dcf94f8]" started-at="2025-11-30T15:08:10 IST" name="validateLoginTest" data-provider="getData" finished-at="2025-11-30T15:08:11 IST" duration-ms="1594" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Expected Title=Adactin.com - Search Hotel, password=Techm@123, username=veera1234}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testscripts.regression.ValidateLogin@7dcf94f8]" started-at="2025-11-30T15:08:11 IST" name="tearDown" finished-at="2025-11-30T15:08:16 IST" duration-ms="4312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testscripts.regression.ValidateLogin -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
